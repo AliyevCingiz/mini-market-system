@@ -1,7 +1,5 @@
 # 🛒 Fayl əsaslı Mini Mağaza Sistemi
 
-Python 3.x ilə yazılmış, verilənlər bazasız (yalnız JSON/log faylları) konsol mağaza sistemi.
-
 ---
 
 ## 🚀 İşə Salma
@@ -9,9 +7,6 @@ Python 3.x ilə yazılmış, verilənlər bazasız (yalnız JSON/log faylları) 
 ```bash
 python main.py
 ```
-
-> Tələb: Python 3.7+  
-> Əlavə kitabxana lazım deyil — yalnız standart `json`, `os`, `time`, `csv`, `datetime` modülləri.
 
 ---
 
